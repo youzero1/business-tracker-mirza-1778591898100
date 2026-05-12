@@ -4,7 +4,7 @@
 
 /* Hero */
 .hero {
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
   padding: var(--spacing-3xl) var(--container-padding);
   text-align: center;
 }
@@ -23,7 +23,7 @@
 }
 
 .heroAccent {
-  color: #c7d2fe;
+  color: #fecaca;
 }
 
 .heroSubtitle {
@@ -121,7 +121,7 @@
 
 .searchInput:focus {
   border-color: var(--color-border-focus);
-  box-shadow: 0 0 0 3px rgba(99,102,241,0.12);
+  box-shadow: 0 0 0 3px rgba(239,68,68,0.12);
 }
 
 .apiNotice {
