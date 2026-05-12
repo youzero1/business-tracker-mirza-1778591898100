@@ -50,13 +50,13 @@ ul, ol {
   --color-surface: #ffffff;
   --color-surface-hover: #f1f3f7;
   --color-border: #e2e5ea;
-  --color-border-focus: #ef4444;
+  --color-border-focus: #111111;
   --color-text: #1a1d23;
   --color-text-muted: #6b7280;
   --color-text-light: #9ca3af;
-  --color-primary: #ef4444;
-  --color-primary-hover: #dc2626;
-  --color-primary-light: #fef2f2;
+  --color-primary: #111111;
+  --color-primary-hover: #000000;
+  --color-primary-light: #f3f3f3;
   --color-danger: #b91c1c;
   --color-danger-hover: #991b1b;
   --color-danger-light: #fee2e2;
